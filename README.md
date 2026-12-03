@@ -52,9 +52,9 @@
 ╭────────────────────────────────────────────────────────────────────────╮
 │ $ ls -la ~/arsenal                                                     │
 │ ---------------------------------------------------------------------- │
-│   languages/  -->  Python   C++   C   Kotlin   Java                    │
-│   ai-tools/   -->  Claude   Git                                        │
-│   targets/    -->  Android  Windows   Linux    PS6                     │
+│   languages/  :  Python   C++   C   Kotlin   Java                      │
+│   ai-tools/   :  Claude   Git                                          │
+│   targets/    :  Android  Windows   Linux    PS6                       │
 ╰────────────────────────────────────────────────────────────────────────╯
 ```
 
